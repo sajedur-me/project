@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OLW Team</title>
+    <link
+      rel="shortcut icon"
+      href="assets/images/site/one-little-web-fav.svg"
+      type="image/x-icon"
+    />
+
+    <!-- Google Font: Open Sans -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 4.6 CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <!-- Font Awesome (icons) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+
+    <!-- External Link CSS (3rd) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!-- ===== Topbar (Green) ===== -->
+    <div class="topbar py-2">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="small text-white">
+          <i class="far fa-envelope mr-2"></i>
+          <a class="text-white" href="mailto:info@olwteam.com"
+            >info@olwteam.com</a
+          >
+          &nbsp;&nbsp;|&nbsp;&nbsp;
+          <i class="fas fa-phone-alt mr-2"></i>
+          <a class="text-white" href="tel:+8801234567890">+880 1234 567890</a>
+        </div>
+        <div
+          class="icon-size d-none d-md-flex align-items-center text-white small"
+        >
+          <span class="mr-3">Welcome to OLW Team</span>
+          <a href="#" class="text-white ml-2"
+            ><i class="fab fa-facebook-square"></i
+          ></a>
+          <a href="#" class="text-white ml-3"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="#" class="text-white ml-3"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Sticky Main Header (Blue) ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light main-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="assets/images/site/one-little-web-fav.svg"
+            alt="logo"
+            height="34"
+            class="mr-2"
+          />
+          <span class="brand-text">OLW Team</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#mainMenu"
+          aria-controls="mainMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav (dropdown + slide-in on mobile) -->
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <!-- Students -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="studentsMenu"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Students
+              </a>
+              <div class="dropdown-menu" aria-labelledby="studentsMenu">
+                <a class="dropdown-item" href="#">Add Student</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Student ID Search</a>
+              </div>
+            </li>
+
+            <!-- Department -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="deptMenu"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Department
+              </a>
+              <div class="dropdown-menu" aria-labelledby="deptMenu">
+                <a class="dropdown-item" href="cst.html">CST</a>
+                <a class="dropdown-item" href="#">Civil</a>
+                <a class="dropdown-item" href="#">Architecture</a>
+              </div>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Admission Information</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Hero Banner ===== -->
+    <section class="hero-banner d-flex align-items-center">
+      <div class="container text-center">
+        <h1 class="h1 mb-3 text-white">Contact Us</h1>
+        <p class="lead mb-4 text-white-50">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem Ipsum has been the industry's standard dummy text ever
+          since the 1500s
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Footer (4 columns, dark) ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- Col 1 -->
+          <div class="col-lg-4 mb-4">
+            <img
+              src="assets/images/site/one-little-web-fav.svg"
+              alt="logo"
+              height="34"
+              class="mb-3"
+            />
+            <h4 class="h4" style="color: #ffffff">Olw Team</h4>
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s.
+            </p>
+          </div>
+
+          <!-- Col 2 -->
+          <div class="col-sm-6 col-lg-2 mb-4">
+            <h4 class="footer-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Team</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3 -->
+          <div class="col-sm-6 col-lg-3 mb-4">
+            <h4 class="footer-title">Location</h4>
+            <strong class="d-block mb-2">Asia HQ</strong>
+            <p class="mb-0">
+              Ranks Business Center<br />Ka-218/1, Pragati Sarani<br />Dhaka
+              1229, Bangladesh
+            </p>
+          </div>
+
+          <!-- Col 4 -->
+          <div class="col-lg-3 mb-4">
+            <h4 class="footer-title">Contact</h4>
+            <p class="mb-2">
+              <i class="fas fa-phone mr-2"></i>
+              <a class="contact-link" href="tel:+8801234567890"
+                >+880 1234 567890</a
+              >
+            </p>
+            <p class="mb-3">
+              <i class="far fa-envelope mr-2"></i>
+              <a class="contact-link" href="mailto:info@olw.com"
+                >info@olwteam.com</a
+              >
+            </p>
+            <div class="social">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="X (Twitter)"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom row -->
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 mt-3"
+        >
+          <div class="mb-2 mb-md-0">
+            <a href="#" class="mr-3">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+          <div class="copy">Copyright © 2025 OLW Team</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- jQuery + Popper + Bootstrap 4.6 JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <!-- External JS (3rd) -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+    <!-- App JS -->
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

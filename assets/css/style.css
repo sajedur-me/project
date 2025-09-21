@@ -1,0 +1,418 @@
+/* ===== Global tokens ===== */
+:root {
+  --color-primary: #1d4ed8; /* Blue */
+  --color-primary-dark: #183eae; /* Darker blue */
+  --color-secondary: #0a8a13; /* Green */
+  --heading-color: #1f2a44; /* Blue-dark for headings */
+  --para-color: #4a4a4a; /* Dark gray for body text */
+  --footer-bg: #101214;
+  --footer-border: #23262b;
+
+  --container-max: 1200px;
+  --gutter: 30px;
+
+  --pt-desktop: 100px;
+  --pb-desktop: 100px;
+  --pt-mobile: 50px;
+  --pb-mobile: 50px;
+}
+
+/* Font */
+body {
+  font-family: "Open Sans", system-ui, -apple-system, Segoe UI, Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  color: var(--para-color);
+  line-height: 1.6;
+}
+
+/* Container override: 1200px */
+@media (min-width: 1200px) {
+  .container {
+    max-width: var(--container-max);
+  }
+}
+
+/* Gutter (keep 30px total) */
+.container {
+  padding-left: calc(var(--gutter) / 2);
+  padding-right: calc(var(--gutter) / 2);
+}
+
+/* Typography (mobile first) */
+.h1,
+h1 {
+  font-weight: 700;
+  color: var(--heading-color);
+  font-size: 30px;
+}
+.h2,
+h2 {
+  font-weight: 700;
+  color: var(--heading-color);
+  font-size: 28px;
+}
+.h3,
+h3 {
+  font-weight: 700;
+  color: var(--heading-color);
+  font-size: 24px;
+}
+.h4,
+h4 {
+  font-weight: 700;
+  color: var(--heading-color);
+  font-size: 22px;
+}
+p {
+  font-size: 16px;
+}
+a,
+a:hover,
+a:focus,
+a:active,
+a:visited {
+  text-decoration: none !important;
+}
+.u-underline {
+  text-decoration: underline !important;
+}
+
+/* Desktop sizes */
+@media (min-width: 992px) {
+  .h1,
+  h1 {
+    font-size: 46px;
+  }
+  .h2,
+  h2 {
+    font-size: 40px;
+  }
+  .h3,
+  h3 {
+    font-size: 36px;
+  }
+  .h4,
+  h4 {
+    font-size: 30px;
+  }
+  p {
+    font-size: 18px;
+  }
+}
+
+/* Small text */
+.small,
+small {
+  font-size: 12px;
+}
+@media (min-width: 992px) {
+  .small,
+  small {
+    font-size: 14px;
+  }
+}
+
+/* Section spacing */
+.section {
+  padding-top: var(--pt-mobile);
+  padding-bottom: var(--pb-mobile);
+}
+@media (min-width: 992px) {
+  .section {
+    padding-top: var(--pt-desktop);
+    padding-bottom: var(--pb-desktop);
+  }
+}
+
+/* ===== Topbar ===== */
+.topbar {
+  background: var(--color-secondary);
+}
+.topbar .icon-size i {
+  font-size: 20px;
+}
+/* ===== Main Navbar ===== */
+.main-nav {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.main-nav .navbar-brand .brand-text {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+.main-nav .nav-link {
+  color: var(--heading-color);
+  padding: 0.75rem 1rem;
+}
+.main-nav .nav-link:hover,
+.main-nav .nav-item.active .nav-link {
+  color: var(--color-secondary);
+}
+
+/* Dropdown: nicer look */
+.dropdown-menu {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.dropdown-item {
+  border-radius: 6px;
+}
+.dropdown-item:hover {
+  background: rgba(13, 110, 253, 0.08);
+}
+
+/* Hover open on desktop */
+@media (min-width: 992px) {
+  .navbar .dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+
+/* Mobile off-canvas slide for collapse */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 270px;
+    height: 100vh;
+    background: #fff;
+    padding: 80px 20px 20px;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.08);
+    transition: right 0.25s ease;
+    z-index: 1040;
+  }
+  .navbar-collapse.show {
+    right: 0;
+  }
+  .navbar-toggler {
+    z-index: 1050;
+  }
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: var(--footer-bg);
+  color: #c9ced6;
+  padding-top: 60px;
+  padding-bottom: 40px;
+  border-top: 1px solid var(--footer-border);
+}
+.site-footer p {
+  color: #c9ced6;
+}
+.footer-title {
+  font-size: 18px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--footer-border);
+}
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-links li {
+  margin-bottom: 8px;
+}
+.footer-links a {
+  color: #c9ced6;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.site-footer .contact-link {
+  color: #c9ced6;
+  text-decoration: none;
+}
+.site-footer .contact-link:hover {
+  color: #fff;
+  text-decoration: underline; /* চাইলে underline দেখান */
+}
+.social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-right: 8px;
+  color: #fff;
+  background: #2a2f36;
+  border-radius: 8px;
+}
+.social a:hover {
+  background: var(--color-primary);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--footer-border);
+}
+.footer-bottom a {
+  color: #c9ced6;
+}
+.footer-bottom a:hover {
+  color: #fff;
+}
+
+.copy {
+  color: #c9ced6;
+}
+
+/* Footer: column-to-column gap = 60px (desktop only) */
+@media (min-width: 992px) {
+  .site-footer .row {
+    margin-left: -30px; /* 30 + 30 = 60 gap তৈরি করতে row-এর নেগেটিভ মার্জিন সামঞ্জস্য */
+    margin-right: -30px;
+  }
+  .site-footer .row > [class*="col-"] {
+    padding-left: 30px; /* ডিফল্ট 15px → 30px */
+    padding-right: 30px; /* ডিফল্ট 15px → 30px */
+  }
+}
+
+/* Utility */
+.text-primary {
+  color: var(--color-primary) !important;
+}
+.bg-primary {
+  background: var(--color-primary) !important;
+}
+.btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+}
+
+/* Hero RGBA overlay with gradient */
+.hero-banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("../images/bg-ima/bg-1.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 65vh;
+  padding-top: var(--pt-mobile);
+  padding-bottom: var(--pb-mobile);
+}
+
+@media (min-width: 992px) {
+  .hero-banner {
+    min-height: 75vh;
+    padding-top: var(--pt-desktop);
+    padding-bottom: var(--pb-desktop);
+  }
+}
+
+/* ===== Two-Column Feature ===== */
+#two-col-feature {
+  background-color: #f7f7f7;
+}
+.feature-split {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* md+ এ পাশে পাশে, সমান উচ্চতা */
+@media (min-width: 768px) {
+  .feature-split {
+    display: flex; /* flex items auto-stretch => equal height */
+  }
+  .feature-media,
+  .feature-body {
+    flex: 1 1 50%;
+  }
+}
+
+/* Left image area */
+.feature-media {
+  position: relative;
+  min-height: 260px; /* মোবাইলে ইমেজ ব্লক দৃশ্যমান রাখতে */
+}
+.feature-media img {
+  position: absolute;
+  inset: 0; /* parent height অনুযায়ী ফুলফিট */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Right content area */
+.feature-body ul li {
+  display: flex;
+  align-items: baseline;
+}
+.feature-body ul li i {
+  color: var(--color-secondary); /* আপনার সবুজ সেকেন্ডারি */
+}
+
+/* ===== Campus Gallery ===== */
+.gallery-card {
+  display: block;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none; /* sitewide underline off */
+}
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* equal-height thumbnails (clean grid) */
+.gallery-thumb {
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* captions */
+#campus-gallery .card-body .h4 {
+  color: var(--heading-color);
+}
+#campus-gallery .card-body p {
+  color: var(--para-color);
+}
+
+/* ===== Student Cards ===== */
+.student-card {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
+}
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+.student-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+.student-card .card-title {
+  color: var(--heading-color);
+}
+
+.student-card .student-phone {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.student-card .student-phone:hover {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}

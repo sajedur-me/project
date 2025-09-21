@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OLW Team</title>
+    <link
+      rel="shortcut icon"
+      href="assets/images/site/one-little-web-fav.svg"
+      type="image/x-icon"
+    />
+
+    <!-- Google Font: Open Sans -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 4.6 CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+
+    <!-- Font Awesome (icons) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+
+    <!-- External Link CSS (3rd) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!-- ===== Topbar (Green) ===== -->
+    <div class="topbar py-2">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="small text-white">
+          <i class="far fa-envelope mr-2"></i>
+          <a class="text-white" href="mailto:info@olwteam.com"
+            >info@olwteam.com</a
+          >
+          &nbsp;&nbsp;|&nbsp;&nbsp;
+          <i class="fas fa-phone-alt mr-2"></i>
+          <a class="text-white" href="tel:+8801234567890">+880 1234 567890</a>
+        </div>
+        <div
+          class="icon-size d-none d-md-flex align-items-center text-white small"
+        >
+          <span class="mr-3">Welcome to OLW Team</span>
+          <a href="#" class="text-white ml-2"
+            ><i class="fab fa-facebook-square"></i
+          ></a>
+          <a href="#" class="text-white ml-3"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="#" class="text-white ml-3"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Sticky Main Header (Blue) ===== -->
+    <nav class="navbar navbar-expand-lg navbar-light main-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="assets/images/site/one-little-web-fav.svg"
+            alt="logo"
+            height="34"
+            class="mr-2"
+          />
+          <span class="brand-text">OLW Team</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#mainMenu"
+          aria-controls="mainMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav (dropdown + slide-in on mobile) -->
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <!-- Students -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="studentsMenu"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Students
+              </a>
+              <div class="dropdown-menu" aria-labelledby="studentsMenu">
+                <a class="dropdown-item" href="#">Add Student</a>
+                <div class="dropdown-divider"></div>
+                <a class="dropdown-item" href="#">Student ID Search</a>
+              </div>
+            </li>
+
+            <!-- Department -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="deptMenu"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Department
+              </a>
+              <div class="dropdown-menu" aria-labelledby="deptMenu">
+                <a class="dropdown-item" href="cst.html">CST</a>
+                <a class="dropdown-item" href="#">Civil</a>
+                <a class="dropdown-item" href="#">Architecture</a>
+              </div>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Admission Information</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Hero Banner ===== -->
+    <section class="hero-banner d-flex align-items-center">
+      <div class="container text-center">
+        <h1 class="h1 mb-3 text-white">Welcome to OLW Team</h1>
+        <p class="lead mb-4 text-white-50">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem Ipsum has been the industry's standard dummy text ever
+          since the 1500s
+        </p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Get Started</a>
+      </div>
+    </section>
+
+    <!-- ===== Feature Cards Section ===== -->
+    <section class="section" id="feature-cards">
+      <div class="container">
+        <!-- Section Head -->
+        <header class="section-head text-center mb-5">
+          <h2 class="h2 mb-3">Our Programs</h2>
+          <p class="section-desc mx-auto">
+            এক–দুই লাইনের ছোট বর্ণনা দিন—এই সেকশনে আমরা কী দেখাব তার সংক্ষিপ্ত
+            পরিচয়।
+          </p>
+        </header>
+
+        <!-- 3 Cards -->
+        <div class="row">
+          <!-- Card 1 -->
+          <div class="col-md-4 mb-4">
+            <article class="card feature-card h-100">
+              <img
+                class="card-img-top"
+                src="assets/images/features/cst.jpg"
+                alt="Program One image"
+              />
+              <div class="card-body">
+                <h4 class="h4 card-title">Program CST</h4>
+                <p class="card-text">
+                  এই প্রোগ্রাম সম্পর্কে ছোট এক লাইনের বা দুই লাইনের বিবরণ।
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4 mb-4">
+            <article class="card feature-card h-100">
+              <img
+                class="card-img-top"
+                src="assets/images/features/civil.jpg"
+                alt="Program Two image"
+              />
+              <div class="card-body">
+                <h4 class="h4 card-title">Program Civil</h4>
+                <p class="card-text">
+                  এই প্রোগ্রামের উদ্দেশ্য, সুবিধা বা মূল তথ্য ১–২ লাইনে লিখুন।
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4 mb-4">
+            <article class="card feature-card h-100">
+              <img
+                class="card-img-top"
+                src="assets/images/features/art.jpg"
+                alt="Program Three image"
+              />
+              <div class="card-body">
+                <h4 class="h4 card-title">Program Architecture</h4>
+                <p class="card-text">
+                  সংক্ষিপ্ত বর্ণনা—ব্যবহারকারীর বোঝার জন্য যথেষ্ট।
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Two-Column Feature (Image Left, Content Right) ===== -->
+    <section class="section" id="two-col-feature">
+      <div class="container">
+        <div class="feature-split shadow-sm">
+          <!-- Left: Image -->
+          <div class="feature-media">
+            <img
+              src="assets/images/features/Campus-photo.jpg"
+              alt="Feature image"
+            />
+          </div>
+
+          <!-- Right: Content -->
+          <div class="feature-body p-4 p-lg-5">
+            <h2 class="h2 mb-3">Our Excellence in Education</h2>
+            <p class="mb-4">
+              আধুনিক ল্যাব, দক্ষ শিক্ষক ও বাস্তবমুখী কারিকুলাম—শিক্ষার্থীদের
+              স্কিল ও ক্যারিয়ার তৈরিতে আমরা সিরিয়াস।
+            </p>
+
+            <ul class="list-unstyled mb-4">
+              <li class="mb-2">
+                <i class="fas fa-check mr-2"></i> ইন্ডাস্ট্রি-অ্যালাইন্ড কোর্স
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-check mr-2"></i> প্রোজেক্ট-ভিত্তিক লার্নিং
+              </li>
+              <li class="mb-2">
+                <i class="fas fa-check mr-2"></i> ক্যারিয়ার গাইডেন্স ও
+                প্লেসমেন্ট
+              </li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Campus Gallery ===== -->
+    <section class="section" id="campus-gallery">
+      <div class="container">
+        <!-- Section head -->
+        <header class="section-head text-center mb-5">
+          <h2 class="h2 mb-3">Campus Gallery</h2>
+          <p class="section-desc mx-auto">
+            আমাদের ক্যাম্পাসের কিছু ঝলক—ল্যাব, লাইব্রেরি, গ্রিন স্পেস, ইভেন্টস।
+          </p>
+        </header>
+
+        <!-- Gallery grid -->
+        <div class="row">
+          <!-- Item 1 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/Campus-photo.jpg"
+              data-caption="Library — Quiet study spaces and rich resources."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/Campus-photo.jpg"
+                alt="Campus Library"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Library</h3>
+                <p class="mb-0">Quiet study spaces and rich resources.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/gallery-1.jpg"
+              data-caption="Computer Lab — Modern setups and hands-on sessions."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/gallery-1.jpg"
+                alt="Computer Lab"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Computer Lab</h3>
+                <p class="mb-0">Modern setups and hands-on sessions.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/gallery-2.jpg"
+              data-caption="Green Campus — Open fields and relaxing spots."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/gallery-2.jpg"
+                alt="Green Campus"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Green Campus</h3>
+                <p class="mb-0">Open fields and relaxing spots.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/gallery-3.jpg"
+              data-caption="Workshop — Project-based learning."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/gallery-3.jpg"
+                alt="Workshop"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Workshop</h3>
+                <p class="mb-0">Project-based learning.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/gallery-4.jpg"
+              data-caption="Auditorium — Seminars and events."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/gallery-4.jpg"
+                alt="Auditorium"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Auditorium</h3>
+                <p class="mb-0">Seminars and events.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="col-sm-6 col-lg-4 mb-4">
+            <a
+              class="gallery-card card"
+              data-fancybox="campus"
+              href="assets/images/features/gallery-5.jpg"
+              data-caption="Sports Area — Healthy mind & body."
+            >
+              <img
+                class="card-img-top gallery-thumb"
+                src="assets/images/features/gallery-5.jpg"
+                alt="Sports Area"
+              />
+              <div class="card-body">
+                <h3 class="h4 mb-1">Sports Area</h3>
+                <p class="mb-0">Healthy mind & body.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Optional: View all button -->
+        <div class="text-center mt-2">
+          <a href="#" class="btn btn-primary">View All Photos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer (4 columns, dark) ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row">
+          <!-- Col 1 -->
+          <div class="col-lg-4 mb-4">
+            <img
+              src="assets/images/site/one-little-web-fav.svg"
+              alt="logo"
+              height="34"
+              class="mb-3"
+            />
+            <h4 class="h4" style="color: #ffffff">Olw Team</h4>
+            <p>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s.
+            </p>
+          </div>
+
+          <!-- Col 2 -->
+          <div class="col-sm-6 col-lg-2 mb-4">
+            <h4 class="footer-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Team</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3 -->
+          <div class="col-sm-6 col-lg-3 mb-4">
+            <h4 class="footer-title">Location</h4>
+            <strong class="d-block mb-2">Asia HQ</strong>
+            <p class="mb-0">
+              Ranks Business Center<br />Ka-218/1, Pragati Sarani<br />Dhaka
+              1229, Bangladesh
+            </p>
+          </div>
+
+          <!-- Col 4 -->
+          <div class="col-lg-3 mb-4">
+            <h4 class="footer-title">Contact</h4>
+            <p class="mb-2">
+              <i class="fas fa-phone mr-2"></i>
+              <a class="contact-link" href="tel:+8801234567890"
+                >+880 1234 567890</a
+              >
+            </p>
+            <p class="mb-3">
+              <i class="far fa-envelope mr-2"></i>
+              <a class="contact-link" href="mailto:info@olw.com"
+                >info@olwteam.com</a
+              >
+            </p>
+            <div class="social">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="X (Twitter)"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom row -->
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 mt-3"
+        >
+          <div class="mb-2 mb-md-0">
+            <a href="#" class="mr-3">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+          <div class="copy">Copyright © 2025 OLW Team</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- jQuery + Popper + Bootstrap 4.6 JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+
+    <!-- External JS (3rd) -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+    <!-- App JS -->
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
